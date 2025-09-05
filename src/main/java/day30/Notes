@@ -1,0 +1,37 @@
+Alerts: Alert is a small message box displayed on the screen to give some information to the user.
+        Alert and webpage are different Alert has no locators.
+        When alert appeared first we need to switch into the alert to handle the alert,
+        then only user can perform the next operation in the webpage.
+
+        Methods in Alert:
+        a.accept()   ==> Accept the alert
+        a.dismiss()  ==> Dismiss the alert
+        a.sendKeys() ==> To insert value in Alert text box
+        a.getText()  ==> To print the text from the alert
+
+
+JavaScripExecutor: Interface
+-JavaScriptExecutor is an interface that helps to execute JavaScrip through Selenium WebDriver
+-In Selenium WebDriver, locators like Xpath, CSS etc are used to identify and perform operations on the
+ web page
+-In case, these locators do not you can use JavaScripExecutor to perform desired operation on a web Element
+
+
+To implement JavaScripExecutor:
+  1. TypeCasting
+      JavaScripExecutor js = (JavaScripExecutor)WEbDriverReferenceName;
+  2. Use methods in JavaScripExecutor
+
+  Methods in JavaScripExecutor:
+
+  arguments[0].setAttribute('value', 'input txt') ==> To pass any value in a text box
+  return arguments[0].getAttribute('value') ==> Retrieves the value of user entered text
+  arguments[0].click ==> For button click
+  arguments[0].scrollIntoView(false) ==> Scroll down
+  arguments[0].scrollIntoView(true)  ==> Scroll up
+
+  When ever we want to retrieve the user entered values the method returns Object.
+  With That object reference name we can do upcasting to get the string values to be printed.
+
+  String s1 = (String)object;
+

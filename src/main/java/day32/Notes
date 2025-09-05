@@ -1,0 +1,49 @@
+TakeScreenshot --> Interface
+TakeScreenshot ts = (TakeScreenshot)WebDriverReferenceName
+
+Methods:
+File src=ts.getScreenshotAs(OutputType.FILE)
+File  Return type for getScreenshotAs( );
+
+Steps:
+1. Typecast
+2. Store screenshot as default
+3. Create a screenshot
+
+The output format of screenshot will be Base64, Bytes, Class, FILE.
+
+In order to store the screenshot in our project folder
+1. After taking screenshot, create a file class '
+2. Create a folder in the package and give the path of the  folder in the File class
+3. In the path at last add the name of the screenshot.
+4. Use FileUtils.copyFile(source, destination); to copy src file and paste it in desired project folder.
+5. copyFile() is a static method in FileUtils class.
+
+VISIBILITY OF A WEB ELEMENT
+
+isEnabled()   --This method is used to check if a Web Element is Enabled or Not
+isDisplayed() --This method is to check is a WebElement is Displayed or not
+isSelected    --This method is used to check if a web element is selectable or not
+
+This methods are widely used in radio button, dropdown, checkbox
+
+
+FRAMES:
+
+html embedded inside another html
+When any WebElement is placed inside the frame we cannot directly access that WebElement
+How do we access such locators:
+  We need to switch into the frame, then only we can access the WebElement
+
+  1. Methods to switch into the frame(method-overloading)
+   driver.switchTo().frame(String Id);
+   driver.switchTo().frame(String name);
+   driver.switchTo().frame(WebElement webElement);
+   driver.switchTo().frame(index);
+
+  2. Methods to switch out of the frame
+      To switch from current frame to parent frame (frame inside frame Concept)
+       driver.switchTo().parentFrame();
+      To switch the control from any frame to main
+       driver.switchTo().defaultContent();
+

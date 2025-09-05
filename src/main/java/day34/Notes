@@ -1,0 +1,35 @@
+FRAME HANDLING
+html embedded inside another html
+When any Web Element is placed inside the frame, we cannot directly access the locator
+In such cases, we need to switch into the frame first and only then we access the web element
+within the frame
+
+
+To switch into the frame
+1. Check if Frame is available in the DOM or not
+2. switch into the frame to access web elements within it
+3. methods to switch into the frame
+   driver.switchTo().frame(String frameId)
+   driver.switchTo().frame(String frameName)
+   driver.switchTo().frame(webElement webElement)
+   driver.switchTo().frame(index)
+4. Methods to switch out of frame
+   driver.switchTo().parentFrame()
+5. To switch the control from any frame to main frame
+    driver.switchTo().defaultContent()
+===========================================================================================
+WINDOW HANDLING
+Whenever we execute any program it can access current window webElement only.
+When we have multiple Windows Opened, we need to switch control between windows to perform
+any action on any web element of any window.
+
+To switch into other window:
+driver.switchTo().window(String url);
+driver.switchTo().window(String title);
+driver.switchTo().window(String windowId);
+
+To find WindowId
+      ParentId:
+         driver.getWindowHandle() --> String
+      ChildId:
+         driver.getWindowHandles() --> Set<String>

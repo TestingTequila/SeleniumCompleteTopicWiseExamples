@@ -1,0 +1,5 @@
+a.doubleClick(WebElement)     ==> To perform double click// Later
+a.contextClick(WebElement)    ==> To Perform Right Click
+a.keyDown(Keys.CONTROL).click(forgottenPasswordLink).keyUp(Keys.CONTROL)==> Open Link in New Tab
+
+=================Handling Alerts===============================

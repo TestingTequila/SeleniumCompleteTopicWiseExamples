@@ -1,0 +1,40 @@
+WAITS:
+  1. Unconditional Wait
+  2. Conditional Wait
+
+  1. Unconditional Wait
+    Thread.sleep();  --> For the given time script will pause its execution.
+                         Even the webelement is found earlier the program will not resume until the given time completes.
+
+    Disadvantages:
+           1. Application will slow down
+           2. Performance will be reduced
+
+  2. Conditional Wait:For a given condition we can make our script to wait is known as conditional wait.
+          Types
+               a) Implicit Wait
+               b) Explicit Wait
+
+               Implicit Wait
+               Whenever we need to find webelement in webpage, if the webelement is not present,
+               before throwing the exception it will wait for the given time.
+               When the webelement appeared the program will resume and it wont wait for the time to complete
+               If it could not find the webelement it will throw TimeOutException.
+               It is applicable for all the locators.
+               Default polling time is 250 ms(milli seconds)[every 250ms it will go and check the webelement found or not)
+
+
+               2.2 Explicit Wait
+               It is applicable for particular locator/ condition.
+               For the given condition to be satisfied or for finding the webelement till that we can make our program to wait.
+               Types
+               1. WebDriverWait
+               2. FluentWait
+               Wait (Wait is the interface)
+               FluentWait implements Wait
+               WebDriverWait extends FluentWait
+               All the methods in fluent wait will also be in WebDriverWait
+               2.2.1 WebDriverWait
+               Whenever the time interval we give it will take only in SECONDS (so we cannot overload).
+               It cannot handle TimeOutException.
+               Default polling time is 500 ms WebDriverWait w = new WebDriverWait(driver, 10);

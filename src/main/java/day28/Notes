@@ -1,0 +1,7 @@
+Methods in Actions Class
+
+a.moveToElement(WebElement)   ==> To move mouse point or Cursor to webElement
+a.dragAndDrop(source, target) ==> for drag and drop option
+a.sendKeys(char sequence)     ==> for passing any value in a text box
+a.doubleClick(WebElement)     ==> To perform double click// Later
+a.contextClick(WebElement)    ==> To Perform Right Click

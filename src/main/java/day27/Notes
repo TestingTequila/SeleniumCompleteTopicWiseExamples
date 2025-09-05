@@ -1,0 +1,17 @@
+WebDriver Methods:
+
+driver.get(String url);           ==> This method will launch the url in configured browser
+driver.getTitle();                ==> This will capture the title of Current PAge
+driver.getCurrentUrl();           ==> This will capture the url of the current PAge
+driver.manage.window.maximize();  ==> This is used to maximize the window
+driver.close();                   ==> This will the current browser
+driver.quit();                    ==> This will close all the browsers in current session {Pending}
+driver.switchTo.alert();          ==> This will switch to alert {Pending}
+
+WebElements Methods
+
+webElement.sendKeys(Char Sequence);           ==> Entering value in a text box
+webElement.click();                           ==> For clicking on any button or link
+webElement.getText();                         ==> For getting the text of any web element
+webElement.getAttribute(String attributeName);==> This will capture the attribute value of any Web element
+webElement.getAttribute(String value)         ==> This will capture the text value we have entered in a text box

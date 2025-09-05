@@ -1,0 +1,6 @@
+Navigation Commands in Selenium
+
+driver.navigate().to("String url")
+driver.navigate().forward()
+driver.navigate().backward()
+driver.navigate().refresh()
